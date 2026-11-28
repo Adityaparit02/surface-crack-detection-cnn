@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+token*.json
+tokens/
+credentials*.json
+client_secret*.json
+
+# Data, models and logs
+*.db
+*.sqlite3
+*.keras
+*.h5
+*.pkl
+*.log
+logs/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+CrackDataset/
+Processed_CrackDataset/
+*.zip
