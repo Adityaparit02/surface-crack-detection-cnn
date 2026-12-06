@@ -1,4 +1,8 @@
+# Training the CNN (crack_detection_cnn.py).
+# For prediction only -- predict.py and predict_app.py -- use
+# requirements-app.txt instead: it leaves out TensorFlow (~600 MB).
 tensorflow
 numpy
 matplotlib
 scikit-learn
+pillow
