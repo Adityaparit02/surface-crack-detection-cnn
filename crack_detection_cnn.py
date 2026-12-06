@@ -58,10 +58,13 @@ check_folder(NEGATIVE_FOLDER)
 
 def get_image_files(folder):
     valid_extensions = (".jpg", ".jpeg", ".png", ".bmp", ".webp")
-    return [
+    # Sorted, because os.listdir order depends on the filesystem. Without a
+    # fixed starting order the seeded shuffle in Step 4 still produces a
+    # different split on a different machine.
+    return sorted([
         file for file in os.listdir(folder)
         if file.lower().endswith(valid_extensions)
-    ]
+    ])
 
 
 positive_images = get_image_files(POSITIVE_FOLDER)

@@ -1,0 +1,9 @@
+# Prediction and tests, without TensorFlow.
+# Enough to run: python predict.py image.jpg
+#                streamlit run predict_app.py
+#                pytest
+numpy
+pillow
+pandas
+streamlit
+pytest

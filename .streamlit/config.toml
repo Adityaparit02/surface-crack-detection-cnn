@@ -1,0 +1,7 @@
+# Keep the app self-contained: no usage statistics are sent anywhere, which
+# also keeps the browser console clean when the machine has no internet access.
+[browser]
+gatherUsageStats = false
+
+[server]
+headless = true
